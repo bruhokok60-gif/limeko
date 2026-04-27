@@ -1,0 +1,322 @@
+
+Details
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #e5e5e5;
+    color: #222;
+}
+
+
+#header,
+#gallery,
+#categories,
+#top,
+#footer {
+    width: 100%;
+}
+
+.header,
+.big,
+#categories,
+#top,
+.footer {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+#limeko {
+    background: #f6b8c3;
+    padding: 10px 18px;
+    font-size: 18px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    margin: 0 20px;
+}
+
+.search form {
+    display: flex; /* Чтобы инпут и кнопка стояли в ряд */
+    width: 100%;
+}
+
+.search input {
+    flex: 1; /* Инпут занимает всё свободное место */
+    height: 40px; /* Фиксированная высота */
+    border: none;
+    background: #d9d9d9;
+    padding: 0 15px;
+    outline: none;
+}
+
+.primary {
+    height: 40px; /* Такая же высота, как у инпута */
+    background: #f6b8c3;
+    border: none;
+    padding: 0 20px;
+    cursor: pointer;
+    font-weight: bold;
+    white-space: nowrap; /* Чтобы текст в кнопке не переносился */
+}
+
+
+
+#gallery {
+    padding: 0 20px;
+}
+
+.big {
+    position: relative;
+    height: 420px;
+    background: url('https://images.unsplash.com/photo-1605100804763-247f67b3557e') center/cover no-repeat;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+
+.big::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.25);
+}
+
+.text-wrapper {
+    position: absolute;
+    left: 40px;
+    bottom: 120px;
+    color: white;
+    font-size: 28px;
+    z-index: 2;
+}
+
+.button {
+    position: absolute;
+    left: 40px;
+    top: 40px;
+    z-index: 2;
+}
+
+.check {
+    background: #f6b8c3;
+    padding: 12px 20px;
+    text-transform: uppercase;
+}
+
+
+
+#categories {
+    padding: 30px 20px;
+}
+
+#categories h2 {
+    margin-bottom: 20px;
+}
+
+.four {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.cat-container img {
+    width: 100%;
+    height: 180px;
+    background: #eee;
+}
+
+.caption {
+    text-align: center;
+    margin-top: 8px;
+}
+
+
+
+#top {
+    padding: 20px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px 16px;
+}
+
+.card {
+    background: #fff;
+    padding: 10px;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card #main {
+    width: 100%;
+    height: 180px;
+    background: #eee;
+}
+
+.card #liked {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+}
+
+#product_name {
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+.rate {
+    font-size: 12px;
+    color: #777;
+}
+
+.price {
+    margin-top: 6px;
+    font-weight: bold;
+}
+
+
+
+#footer {
+    background: #d9d9d9;
+    margin-top: 40px;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 20px;
+}
+
+.footer #limeko {
+    background: black;
+    color: white;
+}
+
+.contact {
+    text-align: right;
+}
+
+
+.all-products-banner {
+    background-color: #f8c0c8;
+    text-align: center;
+    padding: 30px;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+
+#catalog-section {
+    max-width: 1200px;
+    margin: 0 auto 50px;
+    padding: 0 20px;
+}
+
+#catalog-section .grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* Ровно 4 колонки */
+    gap: 40px 20px; /* Отступы: 40px между рядами, 20px между колонками */
+}
+
+
+.card {
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.product-img, .empty-placeholder {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background-color: #f0f0f0;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    border: 1px solid #eee;
+}
+
+#product_name {
+    font-size: 14px;
+    font-weight: normal;
+    margin-bottom: 5px;
+}
+
+.rate {
+    color: #333;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.price {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+
+footer {
+    width: 100%;
+    background-color: #d9d9d9;
+    padding: 40px 0;
+    margin-top: 60px;
+}
+
+.footer-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+
+#footer #limeko, .footer-inner #limeko {
+    background: #000 !important;
+    color: #fff !important;
+    padding: 10px 25px;
+}
+
+.social-dots {
+    display: flex;
+    gap: 15px;
+}
+
+.dot {
+    width: 30px;
+    height: 30px;
+    background: #000;
+    border-radius: 50%;
+}
+
+.contact-info {
+    text-align: right;
+    font-size: 14px;
+    line-height: 1.6;
+}
